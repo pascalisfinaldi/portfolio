@@ -1,0 +1,84 @@
+{
+  "slug": "main",
+  "hero": {
+    "greeting": "Hi,",
+    "name": "I'M PASCALIS BANGKIT FINALDI",
+    "primaryRole": "WEB DESIGNER",
+    "secondaryRole": "MOBILE DEVELOPER",
+    "summary": "I'm Indonesian-based. I am passionate about user experience and constantly strive to create intuitive and engaging applications. My goal is to continue to develop my skills and work on projects that make a positive impact on society. I'm enthusiastic about building something exciting and fun using latest technology"
+  },
+  "personalInfo": {
+    "fullName": "Pascalis Bangkit Finaldi",
+    "birthDate": "1994-05-03",
+    "phone": "+62 82136589943",
+    "email": "pascalis.finaldi@gmail.com",
+    "nationality": "Indonesian",
+    "address": "Yogyakarta",
+    "languages": ["Bahasa", "English"]
+  },
+  "stats": {
+    "experienceStartYear": 2017,
+    "projectsCompleted": 10,
+    "happyCustomers": 15,
+    "coursesCompleted": 10
+  },
+  "techStack": [
+    { "key": "react", "label": "react" },
+    { "key": "flutter", "label": "flutter" },
+    { "key": "dart", "label": "dart" },
+    { "key": "tailwind", "label": "tailwind" },
+    { "key": "html", "label": "html" },
+    { "key": "javascript", "label": "javascript" },
+    { "key": "graphql", "label": "graphql" },
+    { "key": "nextjs", "label": "next js" }
+  ],
+  "experiences": [
+    {
+      "duration": "2017 - 2019",
+      "role": "MOBILE AND WEB DEVELOPER",
+      "company": "ASTRAGRAPHIA - IT",
+      "description": "Responsible to handle mobile and web application development for client. I also involve in development project for big client such as Telkomsel and Astra Property"
+    },
+    {
+      "duration": "2019 - 2022",
+      "role": "MOBILE AND WEB DEVELOPER",
+      "company": "JENIUS by BANK BTPN",
+      "description": "Became React framework expert in building mobile and web application by continuous learning and developing project for Bank BTPN"
+    },
+    {
+      "duration": "2022 - 2023",
+      "role": "MOBILE DEVELOPER",
+      "company": "DKATALIS",
+      "description": "Open new path by learing dart and flutter for developing mobile apps. New journey is always exciting"
+    },
+    {
+      "duration": "2012 - Present",
+      "role": "Freelance Web Designer",
+      "company": "",
+      "description": "My Journey as a UI designer in web application universe is expanding. . ."
+    }
+  ],
+  "projects": [
+    {
+      "label": "Grahamas | Housing Project",
+      "href": "https://grahamas-bers7my48-bangkits.vercel.app/",
+      "type": "external",
+      "open": true
+    },
+    {
+      "label": "SMK Yos Soedarso Sidareja | Schools Web",
+      "href": "https://smkyossoedarsosidareja.sch.id/",
+      "type": "external"
+    },
+    {
+      "label": "Text to Speech | Playground",
+      "href": "/page/text-to-speech",
+      "type": "internal"
+    },
+    {
+      "label": "Animations | Playground",
+      "href": "/page/framer-animations",
+      "type": "internal"
+    }
+  ]
+}

@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "seed:portfolio": "node scripts/seed-portfolio.mjs"
   },
   "dependencies": {
     "@google-cloud/text-to-speech": "^5.0.2",
@@ -14,6 +15,7 @@
     "daisyui": "^2.51.5",
     "eslint-config-next": "^16.2.1",
     "framer-motion": "^12.38.0",
+    "mongodb": "^7.1.1",
     "next": "^16.2.1",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",

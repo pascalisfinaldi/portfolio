@@ -27,6 +27,7 @@ The main goal of this project is to serve as both:
 - DaisyUI
 - Framer Motion
 - Zustand
+- MongoDB
 
 ## Development
 
@@ -39,9 +40,21 @@ npm run dev
 
 Then open http://localhost:3000 in the browser.
 
+## MongoDB Setup
+
+This project can load the portfolio content from MongoDB instead of keeping personal information and experience data hardcoded in the page.
+
+1. Copy `.env.example` to `.env.local`
+2. Set `MONGODB_URI` to your MongoDB connection string
+3. Optionally change `MONGODB_DB_NAME` if you do not want to use the default `portfolio` database
+4. Run `npm run seed:portfolio` to create the `portfolio_content` collection and insert the initial document
+
+The app reads portfolio content through `/api/portfolio`. If the collection does not exist yet, the server code will create it and upsert the default document once MongoDB is configured.
+
 ## Available Scripts
 
 - `npm run dev` starts the development server
 - `npm run build` creates a production build
 - `npm run start` runs the production server
 - `npm run lint` runs ESLint
+- `npm run seed:portfolio` creates or updates the MongoDB portfolio document
