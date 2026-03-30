@@ -1,0 +1,202 @@
+.colorBlock {
+  position: fixed;
+  background-color: goldenrod;
+  height: 200%;
+  width: 100%;
+  transform: rotate(-37deg);
+  left: -83%;
+  top: -50%;
+  z-index: 0;
+}
+
+.mainContent {
+  display: flex;
+}
+
+.photo {
+  position: fixed;
+  height: calc(100vh - 80px);
+  width: 30%;
+  left: 40px;
+  top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 10px;
+  transform: translateZ(0);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: 0 0 7px rgba(0, 0, 0, .9);
+}
+
+
+.photo::before,
+.photo::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+}
+
+/* Conic Gradient Animation */
+.photo::before {
+  animation: 5s rotate linear infinite;
+  width: 200%;
+  height: 200%;
+  background: var(--tile-border);
+
+}
+
+/* Inner Square */
+.photo::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  padding: 1px;
+  border-radius: var(--border-radius);
+  background: black;
+  background-clip: content-box;
+}
+
+.heading {
+  display: grid;
+
+  z-index: 100;
+  /* position: relative; */
+  /* left: 100px; */
+}
+
+.heading h1 {
+  font-size: xx-large;
+  font-weight: 500;
+  line-height: 2em;
+}
+
+.heading p {
+  max-width: 50vw;
+  font-size: large;
+  line-height: 2em;
+}
+
+.highlight_container,
+.highlight {
+  position: relative;
+}
+
+.highlight_container {
+  display: inline-block;
+}
+
+.highlight_container:before {
+  content: " ";
+  display: block;
+  height: 70%;
+  width: 95%;
+  margin-left: -3px;
+  margin-right: -3px;
+  position: absolute;
+  background: goldenrod;
+  transform: rotate(2deg);
+  top: -1px;
+  left: -1px;
+  border-radius: 20% 25% 20% 24%;
+  padding: 6px 3px 3px 6px;
+}
+
+.aboutButton {
+  margin-top: 2em;
+  width: fit-content;
+  padding: 8px 70px 8px 35px;
+  background-color: transparent;
+  background: linear-gradient(to left, goldenrod 50%, black 50%);
+  background-size: 200% 100%;
+  background-position: left bottom;
+  border: 1px solid goldenrod;
+  font-size: larger;
+  border-radius: 1.65em;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  transition: all .3s ease-out;
+}
+
+.aboutButton:hover {
+  background-position: right bottom;
+}
+
+.icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  background-color: goldenrod;
+  height: 55px;
+  width: 55px;
+  border-radius: 50%;
+  top: -1px;
+  right: -1px;
+}
+
+@media only screen and (max-width: 600px) {
+  .main {
+    flex-direction: column;
+    /* align-items: center; */
+  }
+
+  .colorBlock {
+    z-index: -1;
+  }
+  
+  .photo {
+    position: relative;
+    height: 50vh;
+    width: 80vw;
+    left: 10vw;
+    top: 10vh
+  }
+
+  .heading {
+    left: 10vw;
+    top: 5vh
+  }
+
+  .heading h1 {
+    font-size: x-large;
+    font-weight: 400;
+    line-height: 1.5em;
+  }
+
+  .heading p {
+    margin-top: 2em;
+    max-width: 80vw;
+    font-size: large;
+    line-height: 1.5em;
+  }
+
+  .aboutButton {
+    padding: 2px;
+    background-color: goldenrod;
+  }
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(360deg);
+  }
+
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes sweep {
+  from {
+    transform: translateX(-1em)
+  }
+
+  to {
+    transform: translateX(12.5em);
+    animation-timing-function: ease-out;
+  }
+}
