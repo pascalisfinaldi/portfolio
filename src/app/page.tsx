@@ -94,7 +94,6 @@ function HomeContent() {
     const loadPortfolioContent = async () => {
       try {
         const response = await fetch("/api/portfolio", { cache: "no-store" });
-        console.log("p-log response", response);
 
         if (!response.ok) {
           return;
@@ -234,12 +233,13 @@ const DetailResume = ({ content }: { content: PortfolioContent }) => {
 
     return currentAge;
   }, [content.personalInfo.birthDate]);
+  const experiences = useMemo(() => [...content.experiences].reverse(), [content.experiences]);
   const experienceYears = useMemo(() => {
     const currentYear = new Date().getFullYear();
 
     return currentYear - content.stats.experienceStartYear;
   }, [content.stats.experienceStartYear]);
-
+  console.log("experiences", experiences);
   return (
     <motion.div
       variants={wrapperVariants}
@@ -346,10 +346,12 @@ const DetailResume = ({ content }: { content: PortfolioContent }) => {
                 num={content.stats.happyCustomers}
                 label="Happy Customer"
               />
-              <ExperienceBoxComponent
-                num={content.stats.coursesCompleted}
-                label="Course Completed"
-              />
+              {content.stats?.coursesCompleted && (
+                <ExperienceBoxComponent
+                  num={content.stats.coursesCompleted}
+                  label="Course Completed"
+                />
+              )}
             </div>
           </div>
         </div>
@@ -362,7 +364,7 @@ const DetailResume = ({ content }: { content: PortfolioContent }) => {
           </p>
         </div>
         <div className="grid w-full grid-cols-1 gap-10 mt-20 md:w-1/2">
-          {content.experiences.map((experience, index) => (
+          {experiences.map((experience, index) => (
             <EducationExperienceComponent
               key={index}
               duration={experience.duration}

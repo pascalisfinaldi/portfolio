@@ -2,14 +2,14 @@
   "slug": "main",
   "hero": {
     "greeting": "Hi,",
-    "name": "I'M PASCALIS BANGKIT FINALDI",
-    "primaryRole": "WEB DESIGNER",
+    "name": "I'M PASCALIS FINALDI",
+    "primaryRole": "WEBSITE",
     "secondaryRole": "MOBILE DEVELOPER",
-    "summary": "I'm Indonesian-based. I am passionate about user experience and constantly strive to create intuitive and engaging applications. My goal is to continue to develop my skills and work on projects that make a positive impact on society. I'm enthusiastic about building something exciting and fun using latest technology"
+    "summary": "Experience almost a decade as a software engineer. Passion to create software with robust performance and pixel perfect user interface. Very excited about challenge and self improvement to became 1% better than yesterday."
   },
   "personalInfo": {
     "fullName": "Pascalis Bangkit Finaldi",
-    "birthDate": "1994-05-03",
+    "birthDate": "1994-04-03",
     "phone": "+62 82136589943",
     "email": "pascalis.finaldi@gmail.com",
     "nationality": "Indonesian",
@@ -18,9 +18,8 @@
   },
   "stats": {
     "experienceStartYear": 2017,
-    "projectsCompleted": 10,
-    "happyCustomers": 15,
-    "coursesCompleted": 10
+    "projectsCompleted": 20,
+    "happyCustomers": 12
   },
   "techStack": [
     { "key": "react", "label": "react" },
@@ -30,55 +29,84 @@
     { "key": "html", "label": "html" },
     { "key": "javascript", "label": "javascript" },
     { "key": "graphql", "label": "graphql" },
-    { "key": "nextjs", "label": "next js" }
+    { "key": "nextjs", "label": "next js" },
+    { "key": "nestjs", "label": "nest js" },
+    { "key": "nodejs", "label": "node js" }
   ],
   "experiences": [
     {
       "duration": "2017 - 2019",
-      "role": "MOBILE AND WEB DEVELOPER",
+      "role": "Software Engineer - Fullstack",
       "company": "ASTRAGRAPHIA - IT",
       "description": "Responsible to handle mobile and web application development for client. I also involve in development project for big client such as Telkomsel and Astra Property"
     },
     {
       "duration": "2019 - 2022",
-      "role": "MOBILE AND WEB DEVELOPER",
+      "role": "Software Engineer - Frontend",
       "company": "JENIUS by BANK BTPN",
       "description": "Became React framework expert in building mobile and web application by continuous learning and developing project for Bank BTPN"
     },
     {
       "duration": "2022 - 2023",
-      "role": "MOBILE DEVELOPER",
+      "role": "Software Engineer - Frontend",
       "company": "DKATALIS",
       "description": "Open new path by learing dart and flutter for developing mobile apps. New journey is always exciting"
     },
     {
-      "duration": "2012 - Present",
-      "role": "Freelance Web Designer",
-      "company": "",
-      "description": "My Journey as a UI designer in web application universe is expanding. . ."
+      "duration": "2024 - 2026",
+      "role": "Software Engineer - Frontend",
+      "company": "SJS",
+      "description": "Back to react native developer, creating performant investment feature for digital banking application"
+    },
+    {
+      "duration": "2023 - Present",
+      "role": "Software Engineer - Fullstack (Freelance)",
+      "company": "Berijalan Techno Center",
+      "description": "Work with Next Js and Nest Js to architect, improve and develop software in fast paced timeline"
     }
   ],
   "projects": [
     {
-      "label": "Grahamas | Housing Project",
-      "href": "https://grahamas-bers7my48-bangkits.vercel.app/",
+      "label": "ACC ONE | Leasing",
+      "href": "https://www.acc.co.id/homepage",
       "type": "external",
       "open": true
     },
     {
-      "label": "SMK Yos Soedarso Sidareja | Schools Web",
-      "href": "https://smkyossoedarsosidareja.sch.id/",
-      "type": "external"
+      "label": "ACC CAREER | Career Portal",
+      "href": "https://career.acc.co.id/",
+      "type": "external",
+      "open": false
     },
     {
-      "label": "Text to Speech | Playground",
-      "href": "/page/text-to-speech",
-      "type": "internal"
+      "label": "Setir Kanan | Used Car Marketplace",
+      "href": "https://setirkanan.co.id/",
+      "type": "external",
+      "open": false
     },
     {
-      "label": "Animations | Playground",
-      "href": "/page/framer-animations",
-      "type": "internal"
+      "label": "Berichat | Chat application",
+      "href": "https://play.google.com/store/apps/details?id=id.techno.berichat&hl=id",
+      "type": "external",
+      "open": false
+    },
+    {
+      "label": "Anyteams | Project management application",
+      "href": "#",
+      "type": "external",
+      "open": false
+    },
+    {
+      "label": "Grahamas | Housing Project",
+      "href": "https://grahamas-bers7my48-bangkits.vercel.app/",
+      "type": "external",
+      "open": false
+    },
+    {
+      "label": "JENIUS by SMCBI | Digital Banking",
+      "href": "https://www.jenius.com/",
+      "type": "external",
+      "open": false
     }
   ]
 }
